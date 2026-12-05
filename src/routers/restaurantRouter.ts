@@ -4,7 +4,7 @@ import { utils } from "../utils/utils";
 import { restaurantController } from "../controllers/restaurantController";
 import { restaurantValidators } from "../validators/restaurantValidators";
 
-class cityRouter {
+class restaurantRouter {
   public router: Router;
 
   constructor() {
@@ -56,4 +56,4 @@ class cityRouter {
   deleteRoutes() {}
 }
 
-export default new cityRouter().router;
+export default new restaurantRouter().router;
